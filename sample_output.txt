@@ -1,0 +1,19 @@
+1. Add Expense
+2. View Expenses
+3. Total Expenses
+4. Exit
+Choose an option: 1
+Enter date (YYYY-MM-DD): 2025-10-07
+Enter category: Transport
+Enter amount: 150
+Enter note: Bus fare
+✅ Expense added successfully!
+
+1. Add Expense
+2. View Expenses
+3. Total Expenses
+4. Exit
+Choose an option: 2
+
+--- All Expenses ---
+2025-10-07 | Transport | ₹150.0 | Bus fare
