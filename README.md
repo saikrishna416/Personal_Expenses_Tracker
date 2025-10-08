@@ -25,7 +25,7 @@ Perfect for beginners and ideal for showcasing on a fresher’s resume!
 ## ▶️ How to Run
 1. Download or clone this repository  
    ```bash
-   git clone https://github.com/your-username/Personal-Expense-Tracker.git
+   git clone https://github.com/saikrishna416/Personal-Expense-Tracker.git
    cd Personal-Expense-Tracker
    ```
 2. Run the program  
@@ -53,5 +53,5 @@ Enter note: Lunch
 
 ---
 
-👨‍💻 **Author:** Your Name  
+👨‍💻 **Author:** T V Sai Krishna
 📅 **Year:** 2025
